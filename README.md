@@ -1,5 +1,7 @@
 # Emojibook
 
+Emojibook turns words into emoji and emoji back into words using one fixed, public key. Everything runs in your browser, so you can share coded text without a server, account, or private key. It is a word cipher, not encryption.
+
 ## Requirements
 
 - Node.js 22.24.0+ (22.x), 24.24.0+, or 26.15.0+
@@ -45,4 +47,4 @@ A GitHub Pages project site served from a subpath such as `/repo/` will not work
 
 ## Licensing
 
-The application code is MIT licensed. The bundled word list is not covered by the MIT license; its upstream terms permit educational and personal/research use and require permission for other redistribution or commercial use. See `NOTICE.md` before publishing or redistributing the data.
+The application code and the derived word list are MIT licensed. The word list is based on the Google Books Ngram frequency data published by [`orgtre/google-books-ngram-frequency`](https://github.com/orgtre/google-books-ngram-frequency) under CC BY 3.0; attribution and change details are in `NOTICE.md`.

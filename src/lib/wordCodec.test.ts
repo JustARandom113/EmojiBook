@@ -16,11 +16,11 @@ describe("universal word codes", () => {
   });
 
   it("preserves punctuation and spacing", () => {
-    const result = encodeText("Hello,  world!\nSee you.");
+    const result = encodeText("Random,  world!\nSee you.");
     expect(result.emojiCount).toBe(4);
     const decoded = decodeText(result.wire);
     expect(decoded.issues).toEqual([]);
-    expect(decoded.text).toBe("hello,  world!\nsee you.");
+    expect(decoded.text).toBe("random,  world!\nsee you.");
   });
 
   it("decodes without spaces between codes", () => {

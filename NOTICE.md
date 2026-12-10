@@ -1,14 +1,16 @@
 # Data notice
 
+## Emoji data
+
 Emoji sequence data is derived from Unicode `emoji-test.txt`, version 18.0 (2026-04-30), © Unicode, Inc. Unicode Data Files are made available under the Unicode License v3 and the [Unicode Terms of Use](https://www.unicode.org/terms_of_use.html).
 
-The word list is a 9,894-entry subset of the [`first20hours/google-10000-english`](https://github.com/first20hours/google-10000-english) frequency list, which is based on Peter Norvig's Google Trillion Word Corpus data.
+## Word list
 
-The upstream word-list repository does not provide a single standard open-source license. Its [license file](https://github.com/first20hours/google-10000-english/blob/master/LICENSE.md) states that educational and personal/research use is permitted under the LDC license, Norvig's MIT license, and US fair use, and recommends licensing from the Linguistic Data Consortium for commercial use.
+The word list in `src/data/words.json` is derived from the English 1-gram frequency list in [`orgtre/google-books-ngram-frequency`](https://github.com/orgtre/google-books-ngram-frequency), which is based on the [Google Books Ngram Corpus](https://storage.googleapis.com/books/ngrams/books/datasetsv2.html). The upstream frequency list is licensed under the [Creative Commons Attribution 3.0 Unported License](https://creativecommons.org/licenses/by/3.0/).
 
-**The word list is not covered by the MIT License. Redistribution or use outside the upstream educational/personal/research terms requires permission.**
+Changes for this project: entries were lowercased, filtered to ASCII letters, and deduplicated. The resulting 9,996-entry list is distributed under the repository's MIT License, with the upstream attribution above.
 
-The MIT license in `LICENSE` covers the application code only. The data sources above remain subject to their own terms.
+The MIT license in `LICENSE` covers the application code and the derived word list. The upstream data sources above remain subject to their own attribution terms.
 
 ## Bundled code
 
