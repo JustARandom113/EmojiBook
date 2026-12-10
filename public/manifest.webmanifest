@@ -1,0 +1,23 @@
+{
+  "name": "Emojibook",
+  "short_name": "Emojibook",
+  "description": "Turn words into emoji and emoji back into words with one universal key.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1ede4",
+  "theme_color": "#1b2441",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
