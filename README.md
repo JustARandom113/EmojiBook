@@ -2,7 +2,7 @@
 
 ## Requirements
 
-- Node.js 22.22.2+ (22.x), 24.15.0+, or 26.x
+- Node.js 22.24.0+ (22.x), 24.24.0+, or 26.15.0+
 - npm 12.x (tested with 12.2.3)
 
 Node 20 is no longer supported.
